@@ -18,7 +18,7 @@ I turn operational data into decisions and build the software behind it. At IHS 
 
 | Project | What it is | Stack |
 | :--- | :--- | :--- |
-| [PenVia API](https://github.com/AceEmbedded/PenVIa-API) | Personal budgeting backend with registration, login, income, spending and budget limits | Flask, PostgreSQL, SQLAlchemy, Alembic, JWT, Docker |
+| [PenVia API](https://github.com/yusuf-muibi/penvia-backend) | Personal budgeting backend: authentication, income split, spending tracking and budget alerts, with 21 tests | Flask, PostgreSQL, SQLAlchemy, Alembic, JWT, Docker |
 | [Country Currency API](https://github.com/yusuf-muibi/country-currency-api) | REST API that combines country data with live exchange rates and estimates GDP | FastAPI, MySQL, SQLAlchemy, Pillow |
 | [Files Manager](https://github.com/yusuf-muibi/alx-files_manager) | File upload and management API with authentication and background thumbnail jobs | Node.js, Express, MongoDB, Redis, Bull |
 | [Nurse ETR Agent](https://github.com/yusuf-muibi/nurse-etr-agent) | AI agent for patient records, vitals and reminders | FastAPI, Gemini, APScheduler, SQLite |
