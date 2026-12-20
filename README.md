@@ -1,49 +1,43 @@
 # Yusuf Muibi
 
-**Operations & Infrastructure Analyst · AI-Driven Automation · Backend Engineering**  
-Lagos, Nigeria · [LinkedIn](https://www.linkedin.com/in/yusufmuibi) · muibiyusuf@hotmail.com
+**Operations Analyst and Software Engineer** based in Lagos, Nigeria
 
----
+[LinkedIn](https://www.linkedin.com/in/yusufmuibi) | muibiyusuf01@gmail.com | muibiyusuf@hotmail.com
 
-I work at the intersection of infrastructure operations, data, and technology — and I find that's where the most interesting problems live.
+## About
 
-By day, I manage operational analytics and energy performance across 500+ telecom network sites at IHS Towers. My job is to turn complex operational data into decisions: reducing fuel discrepancies, cutting resolution times, and building the reporting infrastructure that helps leadership act faster and smarter.
+I turn operational data into decisions and build the software behind it. At IHS Towers I work as an Analyst in Energy Management Operations across a network of 500+ telecom sites in the Lagos Region, where I report to senior leadership and coordinate vendors, logistics partners and field teams. At Ace Embedded I work as an AI Software Engineer and Product Associate, and I helped build and launch CurateLearn, a live AI learning platform.
 
-By night, I build the tools that make that work better.
+## What I have built
 
----
+**Project ORCA (IHS Towers).** A dashboard connected to the refueling tracker that shows diesel supply variances by field team and by contractor. It gives management evidence to hold teams accountable and to make regional allocation decisions. Internal data, so no code is published.
 
-### What I'm working on
+**CurateLearn** ([curatelearn.com](https://curatelearn.com)). A live AI learning platform that I helped build from concept to production at Ace Embedded.
 
-**Project ORCA** — an internal AI-driven automation initiative I lead at IHS Towers, targeting manual operational inefficiencies across large-scale infrastructure management. Think anomaly detection, automated reporting pipelines, and AI-generated operational briefings. Built with Python, LLM APIs, and a lot of real-world operational context.
+**Backend projects on this profile**
 
----
+| Project | What it is | Stack |
+| :--- | :--- | :--- |
+| [PenVia API](https://github.com/AceEmbedded/PenVIa-API) | Personal budgeting backend with registration, login, income, spending and budget limits | Flask, PostgreSQL, SQLAlchemy, Alembic, JWT, Docker |
+| [Country Currency API](https://github.com/yusuf-muibi/country-currency-api) | REST API that combines country data with live exchange rates and estimates GDP | FastAPI, MySQL, SQLAlchemy, Pillow |
+| [Files Manager](https://github.com/yusuf-muibi/alx-files_manager) | File upload and management API with authentication and background thumbnail jobs | Node.js, Express, MongoDB, Redis, Bull |
+| [Nurse ETR Agent](https://github.com/yusuf-muibi/nurse-etr-agent) | AI agent for patient records, vitals and reminders | FastAPI, Gemini, APScheduler, SQLite |
 
-### Technical stack
+## Skills
 
-```
-Languages     Python · SQL · REST APIs
-Engineering   Backend development · IoT systems · Cloud (AWS)
-Data          Operational analytics · Performance dashboards · Data pipelines
-AI/Automation LLM integration · Workflow automation · Anomaly detection
-```
+- **Languages:** Python, JavaScript, SQL
+- **Backend:** FastAPI, Flask, Node.js, Express, REST APIs, JWT authentication
+- **Data:** PostgreSQL, MySQL, SQLite, MongoDB, Redis, SQLAlchemy, Power BI
+- **Tools:** Git, Docker, Alembic migrations, pytest
 
----
+## Education
 
-### Background
+- Executive Masters in Data Science Management, Rome Business School Nigeria (in view)
+- ALX Software Engineering Programme
+- BSc Computer Science, First Class, Ladoke Akintola University of Technology
+- HND Computer Engineering, Distinction, The Federal Polytechnic, Ilaro
 
-- Analyst, Energy Management Operations — **IHS Towers**
-- AI Software Engineer — **Ace Embedded Ltd**
-- Software Engineering training — **ALX**
-- BSc Computer Science — **LAUTECH**
-- Executive MBA, Data Science Management — **Rome Business School** *(in progress)*
+## Contact
 
----
-
-### What I'm building toward
-
-Operations intelligence and AI-driven infrastructure management. The long-term goal is technology leadership — building systems and teams that make large-scale operations smarter, faster, and more resilient.
-
----
-
-*Currently building the portfolio that proves it. Watch this space.*
+Gmail: muibiyusuf01@gmail.com
+Hotmail: muibiyusuf@hotmail.com
