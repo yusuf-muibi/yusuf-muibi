@@ -118,7 +118,8 @@ See how each request is handled, step by step, on [my portfolio](https://yusuf-m
 | Languages | Python, JavaScript, SQL |
 | Backend | FastAPI, Flask, Node.js, Express, REST design, JWT authentication |
 | Data | PostgreSQL, MySQL, SQLite, MongoDB, Redis, SQLAlchemy, Alembic, Power BI |
-| AI and automation | Gemini API, prompt driven data extraction, APScheduler, Bull queues |
+| AI and automation | Gemini API, OpenAI API, Hugging Face models, prompt driven data extraction, APScheduler, Bull queues |
+| Machine learning (coursework) | TensorFlow, neural networks, computer vision, model training in Python |
 | Quality and delivery | pytest, Mocha, Docker, Docker Compose, Gunicorn, Git |
 
 ## Education
