@@ -18,6 +18,7 @@
 </p>
 
 <p align="center">
+  <a href="https://yusuf-muibi.github.io"><b>Portfolio</b></a> |
   <a href="https://www.linkedin.com/in/yusufmuibi">LinkedIn</a> |
   <a href="mailto:muibiyusuf01@gmail.com">muibiyusuf01@gmail.com</a> |
   <a href="mailto:muibiyusuf@hotmail.com">muibiyusuf@hotmail.com</a> |
@@ -81,10 +82,12 @@ I am working towards the CAPM certification to formalise my project management p
 
 ## Featured projects
 
+See how each request is handled, step by step, on [my portfolio](https://yusuf-muibi.github.io).
+
 | Project | What it does | Built with | Tests |
 | :--- | :--- | :--- | :---: |
-| [**PenVia API**](https://github.com/yusuf-muibi/penvia-backend) | Personal budgeting backend with registration, login, income split, spending limits and budget alerts. Runs in Docker behind Gunicorn. | Flask, PostgreSQL, SQLAlchemy, Alembic, JWT | 21 |
-| [**Nurse ETR Agent**](https://github.com/yusuf-muibi/nurse-etr-agent) | AI agent that turns a nurse's message into patient records, vitals, prescriptions and appointments, with scheduled reminders. | FastAPI, Gemini API, APScheduler, SQLite | 14 |
+| [**PenVia API**](https://github.com/yusuf-muibi/penvia-backend) | Personal budgeting backend with registration, login, income split, spending limits and budget alerts. Exact decimal money and safe repeated requests. | Flask, PostgreSQL, SQLAlchemy, Alembic, JWT, Docker | 30 |
+| [**Nurse ETR Agent**](https://github.com/yusuf-muibi/nurse-etr-agent) | AI agent that turns a nurse's message into patient records, vitals, prescriptions and appointments, with reminders sent to a chat webhook. | FastAPI, Gemini API, APScheduler, SQLite | 56 |
 | [**Country Currency API**](https://github.com/yusuf-muibi/country-currency-api) | Combines country data with live exchange rates, estimates GDP, and serves filtered queries and a generated summary image. | FastAPI, SQLAlchemy, Pillow | 12 |
 | [**Files Manager**](https://github.com/yusuf-muibi/alx-files_manager) | File and folder API with token authentication in Redis and background jobs for thumbnails and emails. | Node.js, Express, MongoDB, Redis, Bull | |
 | [**ExpenseMonitor**](https://github.com/yusuf-muibi/ExpenseMonitor) | Team expense tracker with hashed passwords, per user data and a JSON API. I led the backend. | Flask, SQLAlchemy | 14 |
