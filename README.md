@@ -15,7 +15,6 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Based_in-Lagos,_Nigeria-2ea44f?style=flat-square" alt="Lagos, Nigeria" />
   <img src="https://img.shields.io/badge/Open_to-Backend_and_AI_engineering_roles-blue?style=flat-square" alt="Open to backend and AI engineering roles" />
-  <img src="https://img.shields.io/badge/Degree-First_Class_BSc_Computer_Science-orange?style=flat-square" alt="First Class BSc Computer Science" />
 </p>
 
 <p align="center">
