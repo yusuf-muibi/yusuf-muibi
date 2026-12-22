@@ -72,7 +72,7 @@ flowchart LR
     G --> A
 ```
 
-**Project ORCA, IHS Towers.** Diesel supply to sites often did not last to the end of the cycle, and nobody could say which team or contractor was behind it. I led a small team to build a dashboard connected to the refuelling tracker. It shows variances by field team and by company, so management can approach teams with evidence and decide which regions to move between contractors. The data is internal, so no code is published.
+**Project ORCA, IHS Towers.** Management needed one clear view of fuel supply performance across many sites. I started the project and led a small team to build a Power BI dashboard connected to operational records, so decisions are based on evidence. The data is internal, so no code is published.
 
 **CurateLearn, Ace Embedded.** I helped take an AI learning platform from concept to a live product at [curatelearn.com](https://curatelearn.com), and I support its business strategy and growth planning.
 
