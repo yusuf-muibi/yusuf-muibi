@@ -90,7 +90,7 @@ See how each request is handled, step by step, on [my portfolio](https://yusuf-m
 | [**Nurse ETR Agent**](https://github.com/yusuf-muibi/nurse-etr-agent) | AI agent that turns a nurse's message into patient records, vitals, prescriptions and appointments, with reminders sent to a chat webhook. | FastAPI, Gemini API, APScheduler, SQLite | 74 |
 | [**ML Foundations**](https://github.com/yusuf-muibi/mlfoundations) | Neural networks rebuilt from class exercises, each compared with the simplest method that could do the job, plus a small search engine. | Python, TensorFlow, scikit-learn | 12 |
 | [**Country Currency API**](https://github.com/yusuf-muibi/country-currency-api) | Combines country data with live exchange rates, estimates GDP, and serves filtered queries and a generated summary image. | FastAPI, SQLAlchemy, Pillow | 12 |
-| [**Files Manager**](https://github.com/yusuf-muibi/alx-files_manager) | File and folder API with token authentication in Redis and background jobs for thumbnails and emails. | Node.js, Express, MongoDB, Redis, Bull | |
+| [**filedock**](https://github.com/yusuf-muibi/filedock) | File storage API with token login, folders, private and public files, and image previews made by a background worker. | FastAPI, PostgreSQL, Redis, RQ, Docker | 44 |
 | [**ExpenseMonitor**](https://github.com/yusuf-muibi/ExpenseMonitor) | Team expense tracker with hashed passwords, per user data and a JSON API. I led the backend. | Flask, SQLAlchemy | 14 |
 | [**String Analyzer**](https://github.com/yusuf-muibi/hng_stage1) | API that analyses strings and answers natural language style filter queries. | FastAPI | 9 |
 
@@ -121,7 +121,7 @@ See how each request is handled, step by step, on [my portfolio](https://yusuf-m
 | Data | PostgreSQL, MySQL, SQLite, MongoDB, Redis, SQLAlchemy, Alembic, Power BI |
 | AI and automation | Gemini API, OpenAI API, Hugging Face models, prompt driven data extraction, APScheduler, Bull queues |
 | Machine learning (coursework) | TensorFlow, neural networks, computer vision, model training in Python |
-| Quality and delivery | pytest, Mocha, Docker, Docker Compose, Gunicorn, Git |
+| Quality and delivery | pytest, Docker, Docker Compose, Gunicorn, Git |
 
 ## Education
 
