@@ -29,7 +29,7 @@
 
 ## About me
 
-I build backend systems and AI features, and I run the projects that get them shipped. By day I analyse operations data across 500+ telecom sites at **IHS Towers** and turn it into dashboards that management acts on. I also work as an **AI Software Engineer** at **Ace Embedded**, where I helped build and launch **CurateLearn**, a live AI platform that creates personalised learning paths.
+I build backend systems and AI features, and I run the projects that get them shipped. By day I analyse operations data across hundreds of telecom sites at **IHS Towers** and turn it into dashboards that management acts on. I also work as an **AI Software Engineer** at **Ace Embedded**, where I helped build and launch **CurateLearn**, a live AI platform that creates personalised learning paths.
 
 I care about APIs that are easy to use, schemas that are easy to change, tests that catch mistakes early, and plans that people can follow.
 
