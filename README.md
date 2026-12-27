@@ -72,7 +72,7 @@ flowchart LR
     G --> A
 ```
 
-**Project ORCA, IHS Towers.** Management needed one clear view of fuel supply performance across many sites. I started the project and led a small team to build a Power BI dashboard connected to operational records, so decisions are based on evidence. The data is internal, so no code is published.
+**Operations dashboard, IHS Towers.** Management needed one clear view of performance across many sites. I started the project and led a small team to build a Power BI dashboard, so decisions are based on evidence. This is internal work, so no details or code are published.
 
 **CurateLearn, Ace Embedded.** I helped take an AI learning platform from concept to a live product at [curatelearn.com](https://curatelearn.com), and I support its business strategy and growth planning.
 
@@ -100,7 +100,7 @@ See how each request is handled, step by step, on [my portfolio](https://yusuf-m
 <br/>
 
 + **Fake job listing detection system** (Rome Business School capstone): a system for detecting fraudulent job adverts, in development with a team.
-+ **Project ORCA**: described above, internal to IHS Towers.
++ **Operations dashboard**: described above, internal to IHS Towers.
 + **CurateLearn platform**: commercial product, code not public.
 
 </details>
